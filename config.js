@@ -1,1 +1,0 @@
-window.PRONTOSEG_CONFIG={url:"https://wiagwttxzxeapmtnwsqb.supabase.co",key:"sb_publishable_VGm1CQg6vi5gIA06DVi-zA_b8EesMrV"};
